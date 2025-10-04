@@ -1,0 +1,764 @@
+body {
+  margin: 0;
+  padding: 0;
+  font-family: "Inter", sans-serif;
+}
+
+.container {
+  max-width: 1215px;
+  width: 100%;
+  padding: 0 20px;
+  margin: 0 auto;
+}
+
+.nexcent {
+  background-color: #f5f7fa;
+}
+
+.nexcent__inner {
+  display: flex;
+  align-items: center;
+  padding: 30px 0 30px 0;
+  justify-content: space-between;
+}
+
+.nexcent__center__list {
+  display: flex;
+  gap: 50px;
+  list-style: none;
+  margin: 0;
+  padding: 0;
+}
+
+.nexcent__center__list__item {
+  margin: 0;
+}
+
+.list__item__link {
+  text-decoration: none;
+  color: #18191f;
+  font-weight: 400;
+  font-size: 16px;
+  line-height: 24px;
+  transition: 0.2s ease;
+}
+
+.list__item__link:hover {
+  text-decoration: none;
+  color: #4caf4f;
+}
+
+.nexcent__right__list {
+  display: flex;
+  gap: 14px;
+  list-style: none;
+  margin: 0;
+}
+
+.right__list__item__login {
+  text-decoration: none;
+  color: #4caf4f;
+  font-weight: 500;
+  font-size: 14px;
+  line-height: 20px;
+  padding: 10px 20px 10px 20px;
+}
+
+.right__list__item__signup {
+  text-decoration: none;
+  width: 77px;
+  height: 40px;
+  font-weight: 500;
+  font-size: 14px;
+  padding: 10px 20px 10px 20px;
+  border: 1px solid #4caf4f;
+  color: #ffffff;
+  background-color: #4caf4f;
+  border-radius: 6px;
+  line-height: 20px;
+  text-align: center;
+  transition: 0.2s ease;
+}
+
+.right__list__item__signup:hover {
+  text-decoration: none;
+  width: 77px;
+  height: 40px;
+  font-weight: 500;
+  font-size: 14px;
+  padding: 10px 20px 10px 20px;
+  border: 1px solid #4caf4f;
+  color: #4caf4f;
+  background-color: #ffffff;
+  border-radius: 6px;
+  line-height: 20px;
+  text-align: center;
+  background: transparent;
+}
+
+.lesson {
+  padding: 161px 0px 96px 0px;
+  background-image: url(../images/laptop__guy.png);
+  background-repeat: no-repeat;
+  background-size: 391px 407px;
+  background-position: calc(50% - -361px) calc(50% - -19px);
+  background-color: #f5f7fa;
+}
+
+.lesson__inner {
+  display: flex;
+  justify-content: space-between;
+  width: 657px;
+  height: 276px;
+  padding: 0 0 100px;
+}
+
+.lesson__left {
+  width: 657px;
+  height: 276px;
+}
+
+.lesson__left__title {
+  margin: 0 0 16px 0;
+  font-weight: 600;
+  font-size: 64px;
+  line-height: 76px;
+  color: #4d4d4d;
+}
+
+.lesson__left__title__bottom {
+  color: #4caf4f;
+}
+
+.lesson__left__text {
+  margin: 0 0 32px 0;
+  font-weight: 400;
+  font-size: 16px;
+  line-height: 24px;
+  color: gray;
+}
+
+.lesson__left__link {
+  text-decoration: none;
+  padding: 14px 32px 14px 32px;
+  width: 64px;
+  height: 24px;
+  font-weight: 500;
+  font-size: 16px;
+  line-height: 24px;
+  border-radius: 4px;
+  border: 1px solid #4caf4f;
+  background-color: #4caf4f;
+  color: white;
+  transition: 0.2s ease;
+}
+
+.lesson__left__link:hover {
+  text-decoration: none;
+  width: 64px;
+  height: 24px;
+  font-weight: 500;
+  font-size: 16px;
+  padding: 14px 32px 14px 32px;
+  border: 1px solid #4caf4f;
+  color: #4caf4f;
+  background-color: #ffffff;
+  border-radius: 4px;
+  line-height: 24px;
+  text-align: center;
+  background: transparent;
+}
+
+.clients__inner {
+  padding: 40px 0 40px 0;
+}
+
+.clients__top__title {
+  align-items: center;
+  margin: 0px 0 8px 0;
+  font-weight: 600;
+  font-size: 36px;
+  line-height: 44px;
+  color: #4d4d4d;
+  text-align: center;
+}
+
+.clients__top__text {
+  margin: 0 0 51px 0;
+  font-weight: 400;
+  font-size: 16px;
+  line-height: 24px;
+  color: #717171;
+  text-align: center;
+}
+
+.clients__bottom__list {
+  display: flex;
+  align-items: center;
+  list-style: none;
+  gap: 136px;
+  margin: 0;
+  padding: 0;
+}
+
+.clients__bottom__list__item {
+  border-radius: 8px;
+}
+
+.management__top__title {
+  font-weight: 600;
+  font-size: 36px;
+  line-height: 44px;
+  text-align: center;
+  margin: 0px 0 8px 0;
+  color: #4d4d4d;
+}
+
+.management__top__text {
+  font-weight: 400;
+  font-size: 16px;
+  line-height: 24px;
+  text-align: center;
+  margin: 0 0 40px 0;
+  color: #717171;
+}
+
+.management__bottom__list {
+  display: flex;
+  justify-content: space-between;
+  box-shadow: 0px 2px 4px 0px #abbed133;
+  margin: 0 0 0 0;
+  padding: 0;
+}
+
+.management__bottom__list__item {
+  list-style: none;
+  width: 236px;
+  text-align: center;
+}
+
+.many__title {
+  font-weight: 700;
+  font-size: 28px;
+  line-height: 36px;
+  color: #4d4d4d;
+  text-align: center;
+  margin: 0 0 8px 0;
+}
+
+.many__text {
+  font-weight: 400;
+  font-size: 14px;
+  line-height: 20px;
+  text-align: center;
+  color: #717171;
+  margin: 0;
+}
+
+.many__link__img {
+  margin-bottom: 16px;
+}
+
+.pixel {
+  background-image: url(../images/phone__girl.png);
+  background-repeat: no-repeat;
+  background-size: 441.53px 328.99px;
+  background-position: calc(50% - 235px) calc(50% - 40px);
+  color: #f5f7fa;
+}
+
+.pixel__inner {
+  padding: 120px 0px 150px 635px;
+  gap: 32px;
+  opacity: 0px;
+}
+
+.pixel__right__title {
+  margin: 0px 0 16px 0;
+  font-weight: 600;
+  font-size: 36px;
+  line-height: 44px;
+  color: #4d4d4d;
+}
+
+.pixel__right__text {
+  font-weight: 400;
+  font-size: 14px;
+  line-height: 20px;
+  color: #717171;
+  margin: 0 0 32px 0;
+}
+
+.pixel__right__link {
+  text-decoration: none;
+  padding: 14px 32px 14px 32px;
+  font-weight: 500;
+  font-size: 16px;
+  line-height: 24px;
+  border-radius: 4px;
+  border: 1px solid #4caf4f;
+  background-color: #4caf4f;
+  color: white;
+  transition: 0.2s ease;
+}
+
+.pixel__right__link:hover {
+  text-decoration: none;
+  width: 151px;
+  height: 52px;
+  font-weight: 500;
+  font-size: 16px;
+  padding: 14px 32px 14px 32px;
+  border: 1px solid #4caf4f;
+  color: #4caf4f;
+  background-color: #ffffff;
+  border-radius: 4px;
+  line-height: 24px;
+  text-align: center;
+  background: transparent;
+}
+
+.localhelp {
+  background-color: #f5f7fa;
+}
+
+.localhelp__inner {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  padding: 64px;
+}
+
+.localhelp__left__title {
+  font-weight: 600;
+  font-size: 36px;
+  line-height: 44px;
+  color: #4d4d4d;
+  margin: 0 0 8px 0;
+}
+
+.localhelp__left__text {
+  margin: 0;
+  font-weight: 400;
+  font-size: 16px;
+  line-height: 24px;
+  color: #18191f;
+}
+
+.localhelp__right__list {
+  display: grid;
+  grid-template-columns: repeat(2, 0fr);
+  margin: 0;
+  padding: 0;
+}
+
+.localhelp__right__list__item {
+  list-style: none;
+  width: 200px;
+  display: flex;
+  /* grid-template-columns: 50px auto; */
+  align-items: center;
+  padding: 0 30px 40px 0;
+}
+
+.localhelp__right__list__item__texts {
+  padding: 0 0 0 14.5px;
+}
+
+.local__help__right__list__item__title {
+  margin: 0 0 5px 0;
+  font-weight: 700;
+  font-size: 28px;
+  line-height: 36px;
+  color: #4d4d4d;
+}
+
+.local__help__right__list__item__text {
+  margin: 0;
+  font-weight: 400;
+  font-size: 16px;
+  line-height: 24px;
+  color: #717171;
+}
+
+.design {
+  background-image: url(/images/reall--11--__PHONEgirl.png);
+  background-repeat: no-repeat;
+  background-position: calc(50% - 275px) calc(50% - 0px);
+}
+
+.design__inner {
+  padding: 110px 0 115px 0;
+}
+
+.design__main {
+  width: 661px;
+  margin-left: auto;
+}
+
+.design__main__title {
+  font-weight: 600;
+  font-size: 36px;
+  line-height: 44px;
+  color: #4d4d4d;
+  margin: 0 0 16px 0;
+}
+
+.design__main__text {
+  font-weight: 400;
+  font-size: 14px;
+  line-height: 20px;
+  color: #717171;
+  margin: 0 0 32px 0;
+}
+
+.design__main__link {
+  text-decoration: none;
+  padding: 14px 32px 14px 32px;
+  font-weight: 500;
+  font-size: 16px;
+  line-height: 24px;
+  border-radius: 4px;
+  border: 1px solid #4caf4f;
+  background-color: #4caf4f;
+  color: white;
+  transition: 0.2s ease;
+}
+
+.design__main__link:hover {
+  text-decoration: none;
+  font-weight: 500;
+  font-size: 16px;
+  padding: 14px 32px 14px 32px;
+  border: 1px solid #4caf4f;
+  color: #4caf4f;
+  background-color: #ffffff;
+  border-radius: 4px;
+  line-height: 24px;
+  text-align: center;
+  background: transparent;
+}
+
+.tesla {
+  background-color: #f5f7fa;
+}
+
+.tesla__inner {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  padding: 32px 0;
+}
+
+.tesla__left {
+  width: 748px;
+  height: 324px;
+}
+
+.tesla_left__text {
+  font-weight: 500;
+  font-size: 16px;
+  line-height: 24px;
+  color: #717171;
+  margin: 0 0 16px 0;
+}
+
+.tesla__left__mid__title {
+  font-weight: 600;
+  font-size: 20px;
+  line-height: 28px;
+  color: #4caf4f;
+  margin: 0 0 8px 0;
+}
+
+.tesla__left__mid__text {
+  font-weight: 400;
+  font-size: 16px;
+  line-height: 24px;
+  color: #89939e;
+  margin: 0 0 32px 0;
+}
+
+.tesla__left__bottom {
+  display: flex;
+}
+
+.tesla__left__bottom__link {
+  text-decoration: none;
+  font-weight: 600;
+  font-size: 20px;
+  line-height: 28px;
+  color: #4caf4f;
+  padding: 10px 0 10px 0;
+  width: 290px;
+}
+
+.tesla__left__bottom__list {
+  margin: 0;
+  padding: 0;
+  display: flex;
+  align-items: center;
+  gap: 41px;
+  width: 750px;
+}
+
+.tesla__left__bottom__list__item {
+  list-style: none;
+  margin: 0;
+}
+
+.tesla__left__img {
+  width: 326px;
+  height: 326px;
+  box-shadow: 0px 8px 16px 0px #abbed166;
+  transition: 0.2s ease;
+}
+
+.tesla__left__img:hover {
+  transform: scale(1.1);
+}
+
+.china {
+  padding: 40px 20px;
+}
+
+.china__top {
+  text-align: center;
+  margin: 0 auto 16px auto;
+}
+
+.china__title {
+  font-weight: 600;
+  font-size: 36px;
+  line-height: 44px;
+  color: rgba(77, 77, 77, 1);
+  margin: 0 0 8px 0;
+}
+
+.china__text {
+  font-weight: 400;
+  font-size: 16px;
+  line-height: 24px;
+  color: rgba(113, 113, 113, 1);
+  margin: 0;
+}
+
+.china__cards {
+  display: flex;
+  gap: 20px;
+  justify-content: center;
+}
+
+.china__card {
+  width: 368px;
+  border-radius: 8px;
+  text-align: left;
+  list-style: none;
+  position: relative;
+}
+
+.china__card__img {
+  width: 368px;
+  height: 286px;
+}
+
+.china__card :nth-child(img) img {
+  width: 100%;
+  height: 150px;
+  object-fit: cover;
+  border-radius: 8px 8px 0 0;
+}
+
+.china__bottom {
+  padding: 0;
+  margin: 0;
+}
+
+.chinacardcontent {
+  padding: 16px;
+  display: flex;
+  flex-direction: column;
+  gap: 16px;
+  position: absolute;
+  top: 190px;
+  left: 30px;
+  bottom: 120px;
+  background: rgba(245, 247, 250, 1);
+  width: 270px;
+  border-radius: 8px;
+  height: 126px;
+  box-shadow: 0px 8px 16px 0px rgba(171, 190, 209, 0.4);
+}
+
+.chinacardtitle {
+  font-weight: 600;
+  font-size: 20px;
+  line-height: 28px;
+  margin: 0;
+  color: rgba(113, 113, 113, 1);
+  text-align: center;
+}
+
+.chinacardlink {
+  color: #4caf4f;
+  text-decoration: none;
+  font-weight: 600;
+  font-size: 20px;
+  line-height: 28px;
+  text-align: center;
+}
+
+.libero__inner {
+  text-align: center;
+  padding: 45px 0 100px 0;
+}
+
+.libero__title {
+  font-weight: 600;
+  font-size: 64px;
+  line-height: 76px;
+  text-align: center;
+  color: #263238;
+  margin: 0 0 32px 0;
+}
+
+.libero__link {
+  text-decoration: none;
+  padding: 14px 32px 14px 32px;
+  font-weight: 500;
+  font-size: 16px;
+  line-height: 24px;
+  border-radius: 4px;
+  border: 1px solid #4caf4f;
+  background-color: #4caf4f;
+  color: white;
+  transition: 0.2s ease;
+}
+
+.libero__link:hover {
+  text-decoration: none;
+  font-weight: 500;
+  font-size: 16px;
+  padding: 14px 32px 14px 32px;
+  border: 1px solid #4caf4f;
+  color: #4caf4f;
+  background-color: #ffffff;
+  border-radius: 4px;
+  line-height: 24px;
+  text-align: center;
+  background: transparent;
+}
+
+footer {
+  background-color: #263238;
+}
+
+.footer__inner {
+  padding: 64px 0 20px 0;
+  display: flex;
+  justify-content: space-between;
+}
+
+.footer__first {
+  width: 350px;
+}
+
+.footer__first__list {
+  list-style: none;
+  display: flex;
+  flex-direction: column;
+  margin: 0;
+  padding: 0;
+}
+
+.footer__first__list__logo {
+  list-style: none;
+  display: flex;
+  gap: 16px;
+  margin: 0 0 0 0;
+  padding: 0;
+}
+
+.footer__first__list__item__logo {
+  margin: 0 0 40px 0;
+}
+
+.footer__first__list__item__copy {
+  font-weight: 400;
+  font-size: 14px;
+  line-height: 20px;
+  color: #f5f7fa;
+  margin: 0 0 8px 0;
+}
+
+.footer__first__list__item__text {
+  font-weight: 400;
+  font-size: 14px;
+  line-height: 20px;
+  color: #f5f7fa;
+  margin: 0 0 40px 0;
+}
+
+.footer__second__list {
+  list-style: none;
+  margin: 0;
+  padding: 0;
+}
+
+.footer__second__list__item__title {
+  font-weight: 600;
+  font-size: 20px;
+  line-height: 28px;
+  margin: 0 0 24px 0;
+  color: #ffffff;
+}
+
+.footer__second__list__item__text {
+  font-weight: 400;
+  font-size: 14px;
+  line-height: 20px;
+  color: #f5f7fa;
+  margin: 0 0 12px 0;
+}
+
+.footer__fourth__list {
+  list-style: none;
+  margin: 0;
+  padding: 0;
+}
+
+.footer__fourth__list__item__title {
+  font-weight: 600;
+  font-size: 20px;
+  line-height: 28px;
+  margin: 0 0 24px 0;
+  color: #ffffff;
+}
+
+.footer__fourth__list__item__input {
+  background-color: #515b60;
+  outline: none;
+  padding: 9px 117px 11px 12px;
+  border-radius: 8px;
+  color: rgba(217, 219, 225, 1);
+  width: 130px;
+  border: 2px solid #515b60;
+  font-weight: 400;
+  font-size: 14px;
+  line-height: 20px;
+  background-image: url(/images/send.svg);
+  background-repeat: no-repeat;
+  background-position: calc(50% - -105px) calc(50% - 0px);
+}
+
+.footer__fourth__list__item__input::placeholder {
+  font-family: "Inter", serif;
+  font-weight: 400;
+  font-size: 14px;
+  line-height: 20px;
+  color: rgba(217, 219, 225, 1);
+}
+
+.tesla__box__inner {
+  display: flex;
+}
